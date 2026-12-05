@@ -16,6 +16,8 @@ import time
 
 import requests
 
+from markets import lang_of, new_lead_markets
+
 POOL_FILE = "leads_pool.csv"
 ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
@@ -91,6 +93,22 @@ CITIES = {
     "Davao City":   (7.03, 125.55, 7.15, 125.65),
     "Baguio":       (16.38, 120.57, 16.45, 120.62),
     "Iloilo City":  (10.68, 122.52, 10.76, 122.60),
+    # France + French-speaking Belgium (target market since 2026-11-27).
+    # B2B cold email to a work address is allowed when it is about the
+    # business and has an opt-out. Names must match markets.FRENCH_CITIES.
+    "Paris":        (48.815, 2.25, 48.902, 2.42),
+    "Lyon":         (45.71, 4.79, 45.81, 4.90),
+    "Marseille":    (43.24, 5.33, 43.36, 5.45),
+    "Lille":        (50.60, 3.00, 50.66, 3.11),
+    "Toulouse":     (43.56, 1.38, 43.65, 1.49),
+    "Nice":         (43.67, 7.20, 43.73, 7.30),
+    "Bordeaux":     (44.81, -0.63, 44.87, -0.54),
+    "Nantes":       (47.18, -1.61, 47.25, -1.50),
+    "Montpellier":  (43.57, 3.83, 43.65, 3.92),
+    "Strasbourg":   (48.55, 7.70, 48.61, 7.80),
+    "Bruxelles":    (50.80, 4.30, 50.90, 4.42),
+    "Liège":        (50.60, 5.53, 50.67, 5.62),
+    "Charleroi":    (50.39, 4.40, 50.43, 4.48),
 }
 
 # OSM tag -> the Category string send_outreach uses to pick a template.
@@ -138,6 +156,9 @@ def fetch_city(city, deadline=None):
         return deadline is not None and time.time() > deadline
 
     for group, category in GROUPS:
+        # French health professionals may not advertise deals: no clinics there.
+        if category == "Clinic" and lang_of(city) == "fr":
+            continue
         if out_of_time():
             print(f"  time budget reached, leaving {city} early")
             break
@@ -215,7 +236,10 @@ def generate_leads(limit=60, cities=None, pool_file=POOL_FILE, budget_seconds=BU
                 for row in csv.DictReader(f):
                     known.add((row.get("Email") or "").strip().lower())
 
-    order = cities or random.sample(list(CITIES), len(CITIES))
+    if not cities:
+        markets = new_lead_markets()
+        cities = [c for c in CITIES if markets is None or lang_of(c) in markets]
+    order = random.sample(list(cities), len(cities))
     deadline = time.time() + budget_seconds
     written = 0
     for city in order:

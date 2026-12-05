@@ -10,6 +10,8 @@ import urllib.parse
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
+from markets import lang_of, new_lead_markets
+
 # ==================== CONFIGURATION ====================
 CSV_FILE_PATH = "fillo_leads.csv" if os.path.exists("fillo_leads.csv") else "/Users/mac/.gemini/antigravity/brain/56b36a84-f0a0-4300-a6db-4bcfbafc3216/fillo_leads.csv"
 STATE_FILE_PATH = "outreach_state.json"
@@ -122,37 +124,140 @@ The Fillo Team""",
     },
 }
 
+# French versions for France and Belgium (see markets.py). Same rules:
+# short, plain text, no links, reply by email, signed by the team.
+_CLOSE_FR = """On s'occupe de l'installation avec vous, ça prend environ 5 minutes. Le premier mois est à moitié prix.
+
+Ça vous intéresse ? Répondez simplement « oui » à cet e-mail et on vous envoie les détails.
+
+L'équipe Fillo"""
+
+TEMPLATES_FR = {
+    "barber": {
+        "subject": "fauteuils vides chez {business_name}",
+        "body": """Bonjour,
+
+Quand un client annule à la dernière minute chez {business_name}, le fauteuil reste vide ?
+
+Fillo vous aide à le remplir. Vous publiez le créneau libre en 3 clics. Vos clients reçoivent une alerte sur leur téléphone et le réservent.
+
+""" + _CLOSE_FR,
+    },
+    "salon_spa": {
+        "subject": "annulations chez {business_name}",
+        "body": """Bonjour,
+
+Quand une cliente annule à la dernière minute chez {business_name}, le rendez-vous est perdu ?
+
+Fillo vous aide à le remplir. Vous publiez le créneau libre en 3 clics. Vos clientes reçoivent une alerte sur leur téléphone et le réservent.
+
+""" + _CLOSE_FR,
+    },
+    "clinic": {
+        "subject": "créneaux vides chez {business_name}",
+        "body": """Bonjour,
+
+Quand un patient annule à la dernière minute, le créneau chez {business_name} reste vide ?
+
+Fillo vous aide à le remplir. Vous publiez le créneau libre en 3 clics. Les patients qui vous suivent reçoivent une alerte sur leur téléphone et le réservent.
+
+""" + _CLOSE_FR,
+    },
+    "fitness": {
+        "subject": "places libres chez {business_name}",
+        "body": """Bonjour,
+
+Certains cours chez {business_name} tournent avec des places vides ?
+
+Fillo vous aide à les remplir. Vous publiez les places libres en 3 clics, par exemple une offre pour le cours de ce soir. Vos membres reçoivent une alerte sur leur téléphone et réservent.
+
+""" + _CLOSE_FR,
+    },
+    "f_and_b": {
+        "subject": "heures creuses chez {business_name}",
+        "body": """Bonjour,
+
+Il y a des heures où {business_name} est calme, ou des invendus en fin de journée ?
+
+Fillo vous aide à remplir ces moments. Quand c'est calme, vous publiez une offre en 3 clics, par exemple « 2 cafés pour le prix d'un jusqu'à 16 h ». Les clients qui vous suivent reçoivent une alerte sur leur téléphone et passent vous voir.
+
+""" + _CLOSE_FR,
+    },
+    "general": {
+        "subject": "heures creuses chez {business_name}",
+        "body": """Bonjour,
+
+Il y a des heures creuses ou des annulations de dernière minute chez {business_name} ?
+
+Fillo vous aide à les remplir. Quand c'est calme, vous publiez une offre en 3 clics. Les clients qui vous suivent reçoivent une alerte sur leur téléphone et passent ou réservent.
+
+""" + _CLOSE_FR,
+    },
+}
+
+FOLLOWUPS_FR = {
+    1: {
+        "subject": "{business_name} + Fillo",
+        "body": """Bonjour,
+
+Petit suivi de notre dernier message. Fillo aide les commerces de quartier à remplir leurs heures creuses et leurs créneaux vides. Vous publiez une offre en 3 clics, vos clients la reçoivent sur leur téléphone.
+
+Le premier mois est à moitié prix, et on vous aide à l'installer.
+
+On vous envoie les détails ? Un simple mot en réponse suffit.
+
+L'équipe Fillo""",
+    },
+    2: {
+        "subject": "dernier message pour {business_name}",
+        "body": """Bonjour,
+
+C'est notre dernier e-mail, on ne veut pas encombrer votre boîte.
+
+Si un jour les heures creuses ou les créneaux vides représentent un manque à gagner, répondez simplement « Fillo » et on vous installe tout, avec le premier mois à moitié prix.
+
+Bonne continuation,
+L'équipe Fillo""",
+    },
+}
+
 # Days to wait: follow-up 1 after the first email, follow-up 2 after follow-up 1.
 FOLLOWUP_GAPS_DAYS = {1: 3, 2: 4}
 DAY_SECS = 86400
 
 
-def get_template(category):
+def get_template(category, lang="en"):
+    return (TEMPLATES_FR if lang == "fr" else TEMPLATES)[template_key(category)]
+
+
+def template_key(category):
     cat_lower = category.lower()
     if "barber" in cat_lower:
-        return TEMPLATES["barber"]
+        return "barber"
     elif any(word in cat_lower for word in ["restaurant", "cafe", "café", "coffee", "dining", "food", "bar", "pub",
                                             "bistro", "bakery", "tea", "juice", "ice cream", "lounge"]):
-        return TEMPLATES["f_and_b"]
+        return "f_and_b"
     elif any(word in cat_lower for word in ["clinic", "medspa", "chiropractor", "medical", "dental", "dentist",
                                             "physio"]):
-        return TEMPLATES["clinic"]
+        return "clinic"
     elif any(word in cat_lower for word in ["spa", "salon", "nail", "tattoo", "beauty", "massage", "hair"]):
-        return TEMPLATES["salon_spa"]
+        return "salon_spa"
     elif any(word in cat_lower for word in ["pilates", "gym", "fitness", "yoga", "studio"]):
-        return TEMPLATES["fitness"]
+        return "fitness"
     else:
-        return TEMPLATES["general"]
+        return "general"
 
 
 def render_email(lead, action):
     """(subject, body) for one lead, footer not included."""
+    lang = lang_of(lead.get("Location", ""))
+    followups = FOLLOWUPS_FR if lang == "fr" else FOLLOWUPS
     if action == "followup1":
-        template = FOLLOWUPS[1]
+        template = followups[1]
     elif action == "followup2":
-        template = FOLLOWUPS[2]
+        template = followups[2]
     else:
-        template = get_template(lead.get("Category", ""))
+        template = get_template(lead.get("Category", ""), lang)
     values = {"business_name": lead["Business"], "location": lead.get("Location", "")}
     return template["subject"].format(**values), template["body"].format(**values)
 
@@ -193,12 +298,13 @@ def load_verified(path=VERIFIED_FILE):
         return {ln.strip().lower() for ln in f if ln.strip() and not ln.startswith("#")}
 
 
-def build_work_queue(leads, state, now, limit, replied=(set(), set()), verified=None):
+def build_work_queue(leads, state, now, limit, replied=(set(), set()), verified=None, markets=None):
     """Today's sends: new leads plus follow-ups that are due.
 
     replied=None means the inbox could not be checked, so no follow-ups go out.
     verified=set(...) is safe mode: new leads only if their inbox was confirmed.
     Follow-ups still go out - those addresses already took our first email.
+    markets={"fr"}: first emails only to leads in those languages' cities.
     While new leads wait, follow-ups take at most half the day.
     """
     new, due, seen = [], [], set()
@@ -210,7 +316,8 @@ def build_work_queue(leads, state, now, limit, replied=(set(), set()), verified=
         info = get_lead_info(state, addr)
         status = info.get("status")
         if status == "pending":
-            if verified is None or addr.lower() in verified:
+            in_market = markets is None or lang_of(lead.get("Location", "")) in markets
+            if in_market and (verified is None or addr.lower() in verified):
                 new.append((lead, "initial"))
             continue
         if status != "sent" or replied is None or info.get("replied") or has_replied(addr, *replied):
@@ -313,10 +420,13 @@ def recent_bounce_rate(state, days=BOUNCE_WINDOW_DAYS):
 INSTAGRAM = "Instagram: @joinfillo"
 
 
-def email_footer():
+def email_footer(lang="en"):
     """Instagram handle under the signature, then opt-out line + postal address.
     US CAN-SPAM requires the last two in a commercial email."""
-    out = f"\n{INSTAGRAM}\n\n--\nNot interested? Reply \"no thanks\" and we won't write again.\n"
+    if lang == "fr":
+        out = "\nInstagram\u00a0: @joinfillo\n\n--\nVous n'êtes pas intéressé\u00a0? Répondez «\u00a0non merci\u00a0» et nous ne vous écrirons plus.\n"
+    else:
+        out = f"\n{INSTAGRAM}\n\n--\nNot interested? Reply \"no thanks\" and we won't write again.\n"
     addr = os.environ.get("SENDER_POSTAL_ADDRESS", "").strip()
     if addr:
         out += addr + "\n"
@@ -461,7 +571,8 @@ def main():
         if status in ["bounced", "invalid_domain", "email_not_found", "sent"]:
             continue
 
-        if status == "pending":
+        markets = new_lead_markets()
+        if status == "pending" and (markets is None or lang_of(lead.get("Location", "")) in markets):
             pending_initial.append(lead)
 
     print(f"Pending Initial Outreach: {len(pending_initial)}")
@@ -506,7 +617,7 @@ def main():
         send_telegram_notification(tg_token, tg_chat_id, msg)
 
     # Create work queue: new leads + follow-ups that are due
-    work_queue = build_work_queue(leads, state, now_ts, DAILY_LIMIT, replied, verified)
+    work_queue = build_work_queue(leads, state, now_ts, DAILY_LIMIT, replied, verified, new_lead_markets())
     followups_due = sum(1 for _, a in work_queue if a != "initial")
     print(f"Today's queue: {len(work_queue) - followups_due} first email(s), {followups_due} follow-up(s).")
 
@@ -560,7 +671,7 @@ def main():
         subject, body = render_email(lead, action_type)
         tag = {"followup1": "🔄 FOLLOW-UP 1", "followup2": "🔄 FOLLOW-UP 2"}.get(action_type, "✉️ INITIAL OUTREACH")
 
-        body = body + email_footer()
+        body = body + email_footer(lang_of(lead.get("Location", "")))
 
         print(f"\n[{idx+1}/{len(work_queue)}] [{tag}] Processing: {business_name} ({recipient_email})")
 
