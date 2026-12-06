@@ -5160,42 +5160,50 @@
     "cstone@alchemycoffeephl.com": {
         "status": "sent",
         "sent_at": 1791879883.627371,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796546597.4225626
     },
     "breakfastandlunch@middlechildphilly.com": {
         "status": "sent",
         "sent_at": 1791880178.60606,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796546846.581623
     },
     "hello@triplebottombrewing.com": {
         "status": "sent",
         "sent_at": 1791880429.16792,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796547092.2640793
     },
     "spicecnoodle@gmail.com": {
         "status": "sent",
         "sent_at": 1791880717.732183,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796547278.5919335
     },
     "pizzaplusphilly@gmail.com": {
         "status": "sent",
         "sent_at": 1791880968.9140148,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796547481.1177175
     },
     "dorobetphl@gmail.com": {
         "status": "sent",
         "sent_at": 1791881230.6161666,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796547670.2830527
     },
     "fairmountflavors@gmail.com": {
         "status": "sent",
         "sent_at": 1791881388.7955353,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796547866.5305836
     },
     "theheavymetalhairsalon@gmail.com": {
         "status": "sent",
         "sent_at": 1791881669.7180607,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796548072.011886
     },
     "Info@warhorsebarbellclub.com": {
         "status": "sent",
@@ -5211,87 +5219,104 @@
     "yao920916@gmail.com": {
         "status": "sent",
         "sent_at": 1791957301.0532403,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796548340.6339676
     },
     "highhatcafe@gmail.com": {
         "status": "sent",
         "sent_at": 1791957562.234014,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796548645.2066293
     },
     "dine@katiesinmidcity.com": {
         "status": "sent",
         "sent_at": 1791957831.644286,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796548843.463248
     },
     "ancoranola@gmail.com": {
         "status": "sent",
         "sent_at": 1791958043.818423,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796549105.7891824
     },
     "margotsnola@gmail.com": {
         "status": "sent",
         "sent_at": 1791958203.1321728,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796549380.2165546
     },
     "info@laboulangerienola.com": {
         "status": "sent",
         "sent_at": 1791958404.546397,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796549561.7690413
     },
     "office@galaxietacos.com": {
         "status": "sent",
         "sent_at": 1791958587.5923598,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796549815.5958862
     },
     "info@lucybooneicecream.com": {
         "status": "sent",
         "sent_at": 1791958735.0408056,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796550064.9271832
     },
     "missshirleysonmag@gmail.com": {
         "status": "sent",
         "sent_at": 1791959040.6258507,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796550290.188698
     },
     "ImperialSno@Gmail.com": {
         "status": "sent",
         "sent_at": 1791959320.6961215,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796550546.5385914
     },
     "humblebagelorders@gmail.com": {
         "status": "sent",
         "sent_at": 1791959506.508259,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796550827.1508574
     },
     "blushbeautynola@gmail.com": {
         "status": "sent",
         "sent_at": 1791959715.2090774,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796551119.7465918
     },
     "foh.therose@gmail.com": {
         "status": "sent",
         "sent_at": 1791959977.9178174,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796551322.418206
     },
     "evarestaurantslc@gmail.com": {
         "status": "sent",
         "sent_at": 1791960282.2873478,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796551583.6248746
     },
     "catering.dolcettigelato@gmail.com": {
         "status": "sent",
         "sent_at": 1791960512.9213102,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796551837.237903
     },
     "alek@coffeenoir.com": {
         "status": "sent",
         "sent_at": 1791960800.3580117,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796552113.55097
     },
     "goldenpearlut@gmail.com": {
         "status": "sent",
         "sent_at": 1791961059.1559174,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1796552377.0453224
     },
     "empanadas@argentinasbestslc.com": {
         "status": "sent",
@@ -10813,6 +10838,139 @@
     "contact@thefoodmarketbaltimore.com": {
         "status": "sent",
         "sent_at": 1796466751.999315,
+        "followup_status": "none"
+    },
+    "southlakeunion@therowhouse.com": "email_not_found",
+    "infos@chez-maurice.fr": "email_not_found",
+    "info@pizza-uno.be": "email_not_found",
+    "contact@cafesubuntu.com": "email_not_found",
+    "boulangerie@sanspatron.be": "email_not_found",
+    "veroclajot@icloud.be": "email_not_found",
+    "contact@bouillon-julien.com": "email_not_found",
+    "contact@laforge.paris": "email_not_found",
+    "lamaisonkf@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796546465.2681348,
+        "followup_status": "none"
+    },
+    "contact@lesfleursdumaltnantes.fr": {
+        "status": "sent",
+        "sent_at": 1796546733.080014,
+        "followup_status": "none"
+    },
+    "dockyardnantes@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796546993.8132012,
+        "followup_status": "none"
+    },
+    "lelivebar44@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796547165.3489213,
+        "followup_status": "none"
+    },
+    "placeauxvins44@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796547365.8210008,
+        "followup_status": "none"
+    },
+    "restolechacha@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796547583.2273762,
+        "followup_status": "none"
+    },
+    "boitbrutt.kreptar@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796547739.4775767,
+        "followup_status": "none"
+    },
+    "marina.lunefroide@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796547961.4901779,
+        "followup_status": "none"
+    },
+    "aboireetamangernantes@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796548242.420123,
+        "followup_status": "none"
+    },
+    "pteahkhmer2024@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796548504.8431644,
+        "followup_status": "none"
+    },
+    "contact@casacruz.fr": {
+        "status": "sent",
+        "sent_at": 1796548708.008688,
+        "followup_status": "none"
+    },
+    "boncoeurpizza@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796548948.6538594,
+        "followup_status": "none"
+    },
+    "bonjour@picotafood.com": {
+        "status": "sent",
+        "sent_at": 1796549273.0503218,
+        "followup_status": "none"
+    },
+    "cafe.impertinent@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796549473.3688927,
+        "followup_status": "none"
+    },
+    "labsencenantes@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796549707.2464967,
+        "followup_status": "none"
+    },
+    "lejosephineb@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796549975.565748,
+        "followup_status": "none"
+    },
+    "flemingsy@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796550222.9142556,
+        "followup_status": "none"
+    },
+    "restaurant.lereflet@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796550371.4668562,
+        "followup_status": "none"
+    },
+    "lebistronouveaunantes@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796550703.9698517,
+        "followup_status": "none"
+    },
+    "ferveur.restaurant@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796550966.5321372,
+        "followup_status": "none"
+    },
+    "restocara@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796551253.0743742,
+        "followup_status": "none"
+    },
+    "lapasta.nantes@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796551503.4484208,
+        "followup_status": "none"
+    },
+    "terravega44@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796551684.6862433,
+        "followup_status": "none"
+    },
+    "labocalisa@gmail.com": {
+        "status": "sent",
+        "sent_at": 1796551988.2824917,
+        "followup_status": "none"
+    },
+    "contact@giola.fr": {
+        "status": "sent",
+        "sent_at": 1796552195.6976535,
         "followup_status": "none"
     }
 }
