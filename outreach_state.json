@@ -5643,48 +5643,50 @@
     "info@deuxave.com": {
         "status": "sent",
         "sent_at": 1792132916.2967713,
-        "followup_status": "sent",
-        "followup_sent_at": 1796823512.5365922
+        "followup_status": "done",
+        "followup_sent_at": 1797172027.4978118
     },
     "info@tabernaboston.com": {
         "status": "sent",
         "sent_at": 1792133167.9682987,
-        "followup_status": "sent",
-        "followup_sent_at": 1796823752.2439327
+        "followup_status": "done",
+        "followup_sent_at": 1797172325.368167
     },
     "info@pariscreperie.com": {
         "status": "sent",
         "sent_at": 1792133437.5826788,
-        "followup_status": "sent",
-        "followup_sent_at": 1796823943.0435686
+        "followup_status": "done",
+        "followup_sent_at": 1797172551.7857835
     },
     "info@miraku-usa.com": {
         "status": "sent",
         "sent_at": 1792133673.2952147,
-        "followup_status": "sent",
-        "followup_sent_at": 1796824139.5836947
+        "followup_status": "done",
+        "followup_sent_at": 1797172821.5371726
     },
     "thejointjp@gmail.com": {
         "status": "sent",
         "sent_at": 1792133918.1117299,
-        "followup_status": "sent",
-        "followup_sent_at": 1796824343.243877
+        "followup_status": "done",
+        "followup_sent_at": 1797173009.1888273
     },
     "umamiomakase@gmail.com": {
         "status": "sent",
         "sent_at": 1792134182.493502,
-        "followup_status": "sent",
-        "followup_sent_at": 1796824582.8853855
+        "followup_status": "done",
+        "followup_sent_at": 1797173205.4839995
     },
     "shalom@mamalehs.com": {
         "status": "sent",
         "sent_at": 1792134417.4355216,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797173394.1287825
     },
     "info@thinkingcup.com": {
         "status": "sent",
         "sent_at": 1792134731.5808113,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797173691.9627368
     },
     "ivinita@styledbyivinita.com": "email_not_found",
     "info@miamibeachurgentcare.com": "email_not_found",
@@ -5692,17 +5694,20 @@
     "acrosstheborderfoodtruck@gmail.com": {
         "status": "sent",
         "sent_at": 1792214969.290637,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797173994.9065797
     },
     "info@brendanbehanjp.com": {
         "status": "sent",
         "sent_at": 1792215316.4316385,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797174310.3639233
     },
     "hello@democracybrewing.com": {
         "status": "sent",
         "sent_at": 1792215520.4224408,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797174598.1834092
     },
     "info@cloverfoodlab.com": {
         "status": "sent",
@@ -5713,7 +5718,8 @@
     "jbmausa21@gmail.com": {
         "status": "sent",
         "sent_at": 1792216094.3560684,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797174845.8230307
     },
     "contact@cocoleafboston.com": {
         "status": "bounced",
@@ -5723,17 +5729,20 @@
     "info@purocevichebar.com": {
         "status": "sent",
         "sent_at": 1792216583.3569615,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797175136.0172856
     },
     "info@peregrineboston.com": {
         "status": "sent",
         "sent_at": 1792216800.0981252,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797175415.1957371
     },
     "info@asanctuarycafe.com": {
         "status": "sent",
         "sent_at": 1792217136.1831725,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797175648.366247
     },
     "info@shoreleaveboston.com": {
         "status": "sent",
@@ -5744,52 +5753,62 @@
     "pholerestaurant@gmail.com": {
         "status": "sent",
         "sent_at": 1792217471.4516304,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797175891.9042647
     },
     "info@playpkl.com": {
         "status": "sent",
         "sent_at": 1792217710.9271743,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797176215.3987622
     },
     "info@kavaneotaverna.com": {
         "status": "sent",
         "sent_at": 1792217941.8741837,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797176391.062748
     },
     "phinistacambridge@gmail.com": {
         "status": "sent",
         "sent_at": 1792218144.211872,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797176637.241054
     },
     "judysbaycambridge@gmail.com": {
         "status": "sent",
         "sent_at": 1792218325.570628,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797176895.0500233
     },
     "info@josephinepizza.com": {
         "status": "sent",
         "sent_at": 1792218500.8346987,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797177156.695322
     },
     "cicadacoffeebar@gmail.com": {
         "status": "sent",
         "sent_at": 1792218713.8946352,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797177382.9097612
     },
     "info@purecoldpress.com": {
         "status": "sent",
         "sent_at": 1792218954.3804314,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797177562.735033
     },
     "info@contessaboston.com": {
         "status": "sent",
         "sent_at": 1792219266.5997097,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797177854.259983
     },
     "CustomerService@ChipCityCookies.com": {
         "status": "sent",
         "sent_at": 1792219515.8857656,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1797178114.2770948
     },
     "parla.assembly@gmail.com": {
         "status": "sent",
@@ -11870,6 +11889,137 @@
     "contact.turbozero@gmail.com": {
         "status": "sent",
         "sent_at": 1797095665.2037516,
+        "followup_status": "none"
+    },
+    "info@nomad-community.be": "email_not_found",
+    "foodinspiration.traiteur@gmail.com": "email_not_found",
+    "francois.lafontaine@icloud.com": "email_not_found",
+    "brussels@oreillys.com": "email_not_found",
+    "info@alabecasse.com": "email_not_found",
+    "info@nuevabuenosaires.be": "email_not_found",
+    "lapepiniere44000@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797171932.3410785,
+        "followup_status": "none"
+    },
+    "contact@studio-gymbox.fr": {
+        "status": "sent",
+        "sent_at": 1797172207.888753,
+        "followup_status": "none"
+    },
+    "contact.beaulieufitness@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797172476.5306976,
+        "followup_status": "none"
+    },
+    "in.hubertus@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797172681.1207547,
+        "followup_status": "none"
+    },
+    "contact@bien-erdre.fr": {
+        "status": "sent",
+        "sent_at": 1797172897.8666048,
+        "followup_status": "none"
+    },
+    "contact@sudsudest.fr": {
+        "status": "sent",
+        "sent_at": 1797173100.3994598,
+        "followup_status": "none"
+    },
+    "hello@petrincouchette.com": {
+        "status": "sent",
+        "sent_at": 1797173289.6796074,
+        "followup_status": "none"
+    },
+    "contact@dermelia.fr": {
+        "status": "sent",
+        "sent_at": 1797173563.4529798,
+        "followup_status": "none"
+    },
+    "contact@estitix.fr": {
+        "status": "sent",
+        "sent_at": 1797173841.5697877,
+        "followup_status": "none"
+    },
+    "info@lheuredumassage.fr": {
+        "status": "sent",
+        "sent_at": 1797174167.1726341,
+        "followup_status": "none"
+    },
+    "mandragore.tattoocircle@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797174451.5422983,
+        "followup_status": "none"
+    },
+    "tattookawaii@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797174754.0052955,
+        "followup_status": "none"
+    },
+    "lille@lescentciels.fr": {
+        "status": "sent",
+        "sent_at": 1797174963.6616817,
+        "followup_status": "none"
+    },
+    "institutduventre@orange.fr": {
+        "status": "sent",
+        "sent_at": 1797175234.8594759,
+        "followup_status": "none"
+    },
+    "contact.lille59@laseraddict.fr": {
+        "status": "sent",
+        "sent_at": 1797175485.225216,
+        "followup_status": "none"
+    },
+    "info.flakbar@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797175807.6189816,
+        "followup_status": "none"
+    },
+    "info@rivegaucheliege.be": {
+        "status": "sent",
+        "sent_at": 1797176069.1876998,
+        "followup_status": "none"
+    },
+    "Le.Concordia@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797176287.6044252,
+        "followup_status": "none"
+    },
+    "antipastidisophie@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797176458.1789486,
+        "followup_status": "none"
+    },
+    "ventrecontent@gmail.com": {
+        "status": "sent",
+        "sent_at": 1797176788.1466124,
+        "followup_status": "none"
+    },
+    "ciao@bacibaci.be": {
+        "status": "sent",
+        "sent_at": 1797177054.562349,
+        "followup_status": "none"
+    },
+    "contact@la-felicita.be": {
+        "status": "sent",
+        "sent_at": 1797177236.5182505,
+        "followup_status": "none"
+    },
+    "hello@omacantine.be": {
+        "status": "sent",
+        "sent_at": 1797177490.4279428,
+        "followup_status": "none"
+    },
+    "contact@madameboverie.be": {
+        "status": "sent",
+        "sent_at": 1797177680.8836367,
+        "followup_status": "none"
+    },
+    "info@casaverderestaurant.com": {
+        "status": "sent",
+        "sent_at": 1797177978.5762475,
         "followup_status": "none"
     }
 }
