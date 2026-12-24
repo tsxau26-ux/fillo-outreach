@@ -6655,67 +6655,80 @@
     "bigtexgym@gmail.com": {
         "status": "sent",
         "sent_at": 1792734769.0110035,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798097187.3919952
     },
     "thepilatesmovementstudio@gmail.com": {
         "status": "sent",
         "sent_at": 1792735020.6151547,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798097449.048493
     },
     "speed@1upsport.com": {
         "status": "sent",
         "sent_at": 1792735289.1147053,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798097763.676623
     },
     "info.lakeline@alloyatx.com": {
         "status": "sent",
         "sent_at": 1792735504.0250616,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798097982.2798142
     },
     "info@musclelabsgym.com": {
         "status": "sent",
         "sent_at": 1792735777.6762595,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798098232.724837
     },
     "info@kcdentalaustin.com": {
         "status": "sent",
         "sent_at": 1792736020.5078886,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798098435.2970898
     },
     "hello@statepark.is": {
         "status": "sent",
         "sent_at": 1792736283.8384008,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798098653.3819277
     },
     "Boston@barkingcrab.com": {
         "status": "sent",
         "sent_at": 1792736451.4260027,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798098907.7831159
     },
     "hello@eatgreekboston.com": {
         "status": "sent",
         "sent_at": 1792736732.7254236,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798099195.315586
     },
     "iceandspice@comcast.net": {
         "status": "sent",
         "sent_at": 1792737040.6135468,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798099453.8693025
     },
     "rodeyusa@hotmail.com": {
         "status": "sent",
         "sent_at": 1792737285.428285,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798099608.1041791
     },
     "info@highlandkitchen.com": {
         "status": "sent",
         "sent_at": 1792737447.6462755,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798099775.9291658
     },
     "info@vialecambridge.com": {
         "status": "sent",
         "sent_at": 1792737663.2002633,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798099950.4540286
     },
     "costellos617@yahoo.com": {
         "status": "bounced",
@@ -6730,12 +6743,14 @@
     "info@forgebakingco.com": {
         "status": "sent",
         "sent_at": 1792738471.7479134,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798100104.5511003
     },
     "info@littledonkeybos.com": {
         "status": "sent",
         "sent_at": 1792738656.4731083,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798100272.7651167
     },
     "richard@toscanoboston.com": {
         "status": "sent",
@@ -6746,37 +6761,44 @@
     "bukowskitavern@yahoo.com": {
         "status": "sent",
         "sent_at": 1792739082.5105605,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798100603.620791
     },
     "info@jaho.com": {
         "status": "sent",
         "sent_at": 1792739362.2925987,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798100805.8076808
     },
     "info@bambara-cambridge.com": {
         "status": "sent",
         "sent_at": 1792739675.2360065,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798100988.816833
     },
     "Bluenileincjp@gmail.com": {
         "status": "sent",
         "sent_at": 1792739860.830504,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798101177.2699904
     },
     "dorchesterhomestead@gmail.com": {
         "status": "sent",
         "sent_at": 1792740054.246595,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798101418.9476898
     },
     "highspotdeliboston@gmail.com": {
         "status": "sent",
         "sent_at": 1792740285.702442,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798101633.519529
     },
     "manager@dirtywaterdough.com": {
         "status": "sent",
         "sent_at": 1792740560.1590946,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798101883.448552
     },
     "info@prostportland.com": "email_not_found",
     "info@cluxtonalleyroasters.com": "email_not_found",
@@ -6801,17 +6823,20 @@
     "hello@revivalcafeandkitchen.com": {
         "status": "sent",
         "sent_at": 1792820036.2433002,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798102187.9387813
     },
     "hello@krasiboston.com": {
         "status": "sent",
         "sent_at": 1792820297.30902,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798102500.756238
     },
     "umai-ma@live.com": {
         "status": "sent",
         "sent_at": 1792820623.119765,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798102650.874654
     },
     "lobstahrollma@gmail.com": {
         "status": "sent",
@@ -13465,9 +13490,9 @@
         "followup_status": "none"
     },
     "info@lecountrystore.com": {
-        "status": "sent",
+        "status": "bounced",
         "sent_at": 1798014104.4259615,
-        "followup_status": "none"
+        "bounced_at": 1798095771.4817667
     },
     "contact@delibao.fr": {
         "status": "sent",
@@ -13475,9 +13500,9 @@
         "followup_status": "none"
     },
     "info@laromate.fr": {
-        "status": "sent",
+        "status": "bounced",
         "sent_at": 1798014601.0247822,
-        "followup_status": "none"
+        "bounced_at": 1798095771.4817667
     },
     "contact@zeste-restaurant.com": {
         "status": "sent",
@@ -13485,9 +13510,9 @@
         "followup_status": "none"
     },
     "contact@mascareignes-cafe.fr": {
-        "status": "sent",
+        "status": "bounced",
         "sent_at": 1798015088.4412098,
-        "followup_status": "none"
+        "bounced_at": 1798095771.4817667
     },
     "compagnonsdelagrappe@gmail.com": {
         "status": "sent",
@@ -13502,6 +13527,151 @@
     "contact@nuances-restaurant.com": {
         "status": "sent",
         "sent_at": 1798015960.0456116,
+        "followup_status": "none"
+    },
+    "morselli.elise@gmail.com": {
+        "status": "bounced",
+        "sent_at": null,
+        "bounced_at": 1798095771.4817667
+    },
+    "pigalle@le17-45.fr": "email_not_found",
+    "contact@boulangerie-sesame.fr": "email_not_found",
+    "contact9@hypnosebar.com": "email_not_found",
+    "bonjour@joyeux.fr": "email_not_found",
+    "contact@brasserie-louise.com": "email_not_found",
+    "contact@pubmollystrasbourg.fr": "email_not_found",
+    "contact@au-crocodile.com": "email_not_found",
+    "contact@restaurantlavignette.fr": "email_not_found",
+    "contact@legrandshanghai.fr": "email_not_found",
+    "info@auxarmesdestrasbourg.fr": "email_not_found",
+    "info@cafe-brant.fr": "email_not_found",
+    "info@saintsepulcre.com": "email_not_found",
+    "contact@pharamond-strasbourg.fr": "email_not_found",
+    "chezlonclefreddy@icloud.com": "email_not_found",
+    "strasbourg@bistrodescopains.com": "email_not_found",
+    "contact@bella-bay.fr": {
+        "status": "sent",
+        "sent_at": 1798097100.1079664,
+        "followup_status": "none"
+    },
+    "contact@boccamar.com": {
+        "status": "sent",
+        "sent_at": 1798097325.8967967,
+        "followup_status": "none"
+    },
+    "contact@maison-joia.com": {
+        "status": "sent",
+        "sent_at": 1798097583.0718155,
+        "followup_status": "none"
+    },
+    "pirouette.nice@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798097890.7361116,
+        "followup_status": "none"
+    },
+    "lacharbonnadenice@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798098099.3295062,
+        "followup_status": "none"
+    },
+    "koocfrance@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798098372.4020014,
+        "followup_status": "none"
+    },
+    "info@readtheroombookstore.com": {
+        "status": "sent",
+        "sent_at": 1798098575.3427415,
+        "followup_status": "none"
+    },
+    "dafrancesconice@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798098788.5184891,
+        "followup_status": "none"
+    },
+    "accueil-nice@groupebarriere.com": {
+        "status": "sent",
+        "sent_at": 1798099033.196027,
+        "followup_status": "none"
+    },
+    "kai@realstone.fr": {
+        "status": "sent",
+        "sent_at": 1798099317.2111828,
+        "followup_status": "none"
+    },
+    "maison.framboisier@outlook.com": {
+        "status": "sent",
+        "sent_at": 1798099540.5242903,
+        "followup_status": "none"
+    },
+    "contact@painnoir-painblanc.fr": {
+        "status": "sent",
+        "sent_at": 1798099677.2787414,
+        "followup_status": "none"
+    },
+    "boulangerie-woerle@orange.fr": {
+        "status": "sent",
+        "sent_at": 1798099860.2798073,
+        "followup_status": "none"
+    },
+    "monatelier116@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798100013.5588882,
+        "followup_status": "none"
+    },
+    "contact@petrinbdb.eu": {
+        "status": "sent",
+        "sent_at": 1798100185.7038972,
+        "followup_status": "none"
+    },
+    "boulangeriehanss@yahoo.fr": {
+        "status": "sent",
+        "sent_at": 1798100444.902489,
+        "followup_status": "none"
+    },
+    "la.boulange.strasbourg@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798100682.7711968,
+        "followup_status": "none"
+    },
+    "contact.maboulangerie@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798100885.921901,
+        "followup_status": "none"
+    },
+    "contact@fournildessaveurs.fr": {
+        "status": "sent",
+        "sent_at": 1798101065.2303226,
+        "followup_status": "none"
+    },
+    "lille.rihour@mamatte.fr": {
+        "status": "sent",
+        "sent_at": 1798101261.4020627,
+        "followup_status": "none"
+    },
+    "contact@ogre-de-carrouselberg.com": {
+        "status": "sent",
+        "sent_at": 1798101560.3427572,
+        "followup_status": "none"
+    },
+    "ilfornolille@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798101803.7382486,
+        "followup_status": "none"
+    },
+    "antoine.lesage.59@orange.fr": {
+        "status": "sent",
+        "sent_at": 1798102029.6960213,
+        "followup_status": "none"
+    },
+    "vianneydegruson@hotmail.com": {
+        "status": "sent",
+        "sent_at": 1798102343.5771759,
+        "followup_status": "none"
+    },
+    "pruvost.antoine@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798102577.3719447,
         "followup_status": "none"
     }
 }
