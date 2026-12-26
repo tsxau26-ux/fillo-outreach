@@ -6875,10 +6875,9 @@
         "followup_sent_at": 1798185062.6185071
     },
     "info@belgacafe.com": {
-        "status": "sent",
+        "status": "bounced",
         "sent_at": 1792822322.1291075,
-        "followup_status": "sent",
-        "followup_sent_at": 1798185382.4467986
+        "bounced_at": 1798268268.6060128
     },
     "nextleveldc15@gmail.com": {
         "status": "sent",
@@ -6997,67 +6996,80 @@
     "info@amicodc.com": {
         "status": "sent",
         "sent_at": 1792908302.8946931,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798269700.580595
     },
     "coffeetalk@thecoffeebardc.com": {
         "status": "sent",
         "sent_at": 1792908605.1165571,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798270003.3339937
     },
     "info@tigerforkdc.com": {
         "status": "sent",
         "sent_at": 1792908836.4432428,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798270203.7613175
     },
     "info@sylvancafe.com": {
         "status": "sent",
         "sent_at": 1792909143.0298963,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798270449.9515436
     },
     "info@phoxotic.com": {
         "status": "sent",
         "sent_at": 1792909469.916197,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798270675.3427434
     },
     "info.pennquarter@citytap.com": {
         "status": "sent",
         "sent_at": 1792909772.697884,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798270902.2230005
     },
     "info@redlightbardc.com": {
         "status": "sent",
         "sent_at": 1792910018.3462274,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798271212.132457
     },
     "info@nuvegancafe.com": {
         "status": "sent",
         "sent_at": 1792910306.1430125,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798271391.950842
     },
     "contact@ivyandconey.com": {
         "status": "sent",
         "sent_at": 1792910525.34247,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798271673.3894787
     },
     "info@crepeaway.com": {
         "status": "sent",
         "sent_at": 1792910758.7467632,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798271973.1952
     },
     "stanselm.info@starr-restaurant.com": {
         "status": "sent",
         "sent_at": 1792911073.6786673,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798272209.5344684
     },
     "info@lostgenbrewing.com": {
         "status": "sent",
         "sent_at": 1792911287.336606,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798272414.1966972
     },
     "inquiries@bistrotducoin.com": {
         "status": "sent",
         "sent_at": 1792911528.184414,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798272700.4811099
     },
     "shenaniganspubdc@yahoo.com": {
         "status": "bounced",
@@ -7067,62 +7079,74 @@
     "hello@jackpotdc.com": {
         "status": "sent",
         "sent_at": 1792911893.7174082,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798272976.8376794
     },
     "events@lostandfounddc.com": {
         "status": "sent",
         "sent_at": 1792912148.8712964,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798273162.9679203
     },
     "info@baansiamdc.com": {
         "status": "sent",
         "sent_at": 1792912422.184443,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798273416.032721
     },
     "morinidcinfo@altamareagroup.com": {
         "status": "sent",
         "sent_at": 1792912647.626675,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798273683.4882722
     },
     "info@thedabney.com": {
         "status": "sent",
         "sent_at": 1792912929.9817793,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798273922.8457055
     },
     "eat@ghostburgerdc.com": {
         "status": "sent",
         "sent_at": 1792913185.1858838,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798274169.2020035
     },
     "info@allpurposedc.com": {
         "status": "sent",
         "sent_at": 1792913497.91771,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798274480.9261818
     },
     "toffsfoodventuresinc@gmail.com": {
         "status": "sent",
         "sent_at": 1792994120.4625664,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798274646.9235258
     },
     "ekamyogacenter@gmail.com": {
         "status": "sent",
         "sent_at": 1792994396.3579051,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798274987.2691987
     },
     "balayyoga@gmail.com": {
         "status": "sent",
         "sent_at": 1792994629.3354611,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798275201.8118653
     },
     "theshopmia2024@gmail.com": {
         "status": "sent",
         "sent_at": 1792994894.9217443,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798275453.191921
     },
     "nayra@lasrosasmiami.com": {
         "status": "sent",
         "sent_at": 1792995142.0067878,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798275653.3207896
     },
     "gablesnailsonponce@gmail.com": {
         "status": "sent",
@@ -13713,9 +13737,9 @@
         "followup_status": "none"
     },
     "letaj33@yahoo.com": {
-        "status": "sent",
+        "status": "bounced",
         "sent_at": 1798184111.694863,
-        "followup_status": "none"
+        "bounced_at": 1798268268.6060128
     },
     "kabuki.bruxelles@gmail.com": {
         "status": "sent",
@@ -13790,7 +13814,8 @@
     "gerance.fleur@gmail.com": {
         "status": "sent",
         "sent_at": 1798187806.0720365,
-        "followup_status": "none"
+        "followup_status": "none",
+        "replied": true
     },
     "laturbean@gmail.com": {
         "status": "sent",
@@ -13815,7 +13840,8 @@
     "info@agra-restaurant.be": {
         "status": "sent",
         "sent_at": 1798188881.979754,
-        "followup_status": "none"
+        "followup_status": "none",
+        "replied": true
     },
     "info@philema.be": {
         "status": "sent",
@@ -13825,6 +13851,140 @@
     "contact@bouloulam.fr": {
         "status": "sent",
         "sent_at": 1798189317.7219007,
+        "followup_status": "none"
+    },
+    "pperrin@groupeflo.fr": "email_not_found",
+    "contact@labellesouad.fr": "email_not_found",
+    "contact@reflet-obione.com": "email_not_found",
+    "florianvenier@pizzasiciliana.fr": "email_not_found",
+    "contact@makilakafe.com": "email_not_found",
+    "contact@dose-jus-fooding.fr": "email_not_found",
+    "contact@familia-brasserie.fr": "email_not_found",
+    "contact@moraju.fr": "email_not_found",
+    "contact@blaze-trip-sushi-bordeaux.fr": "email_not_found",
+    "info@micielopatisserie.com": {
+        "status": "sent",
+        "sent_at": 1798269588.2502947,
+        "followup_status": "none"
+    },
+    "contact@boulangerieb3.fr": {
+        "status": "sent",
+        "sent_at": 1798269861.8785067,
+        "followup_status": "none"
+    },
+    "boulangeriepatisserieeva@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798270067.7517982,
+        "followup_status": "none"
+    },
+    "contact@laptiteboulangerie.fr": {
+        "status": "sent",
+        "sent_at": 1798270324.4029346,
+        "followup_status": "none"
+    },
+    "contact@artisan-honore.fr": {
+        "status": "sent",
+        "sent_at": 1798270575.6761477,
+        "followup_status": "none"
+    },
+    "levain.levin.bordeaux@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798270812.9511554,
+        "followup_status": "none"
+    },
+    "contact@cassonade.fr": {
+        "status": "sent",
+        "sent_at": 1798271034.2965112,
+        "followup_status": "none"
+    },
+    "merrypaul33@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798271291.5509672,
+        "followup_status": "none"
+    },
+    "contact@ceres-boulangerie.com": {
+        "status": "sent",
+        "sent_at": 1798271541.6229463,
+        "followup_status": "none"
+    },
+    "bht.hallestalence@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798271828.7594216,
+        "followup_status": "none"
+    },
+    "contact@sculptpilates.fr": {
+        "status": "sent",
+        "sent_at": 1798272042.80414,
+        "followup_status": "none"
+    },
+    "yogapopteam@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798272342.2070765,
+        "followup_status": "none"
+    },
+    "trainingarena33@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798272527.3063576,
+        "followup_status": "none"
+    },
+    "saint-genes@elevate-fitness.fr": {
+        "status": "sent",
+        "sent_at": 1798272821.3024123,
+        "followup_status": "none"
+    },
+    "197box@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798273077.2178056,
+        "followup_status": "none"
+    },
+    "bordeaux-meriadeck@fitnesspark.fr": {
+        "status": "sent",
+        "sent_at": 1798273261.5639324,
+        "followup_status": "none"
+    },
+    "contact@ressourceclub.com": {
+        "status": "sent",
+        "sent_at": 1798273571.8310246,
+        "followup_status": "none"
+    },
+    "lebouscat@my-big-bang.fr": {
+        "status": "sent",
+        "sent_at": 1798273786.9433115,
+        "followup_status": "none"
+    },
+    "contact@ultimate-physical.com": {
+        "status": "sent",
+        "sent_at": 1798274023.7342236,
+        "followup_status": "none"
+    },
+    "hugo@latriumcoaching.com": {
+        "status": "sent",
+        "sent_at": 1798274350.3934674,
+        "followup_status": "none"
+    },
+    "chartrons@elevate-fitness.fr": {
+        "status": "sent",
+        "sent_at": 1798274575.5039146,
+        "followup_status": "none"
+    },
+    "le-bouscat@fitnesspark.fr": {
+        "status": "sent",
+        "sent_at": 1798274812.8063152,
+        "followup_status": "none"
+    },
+    "bassins-a-flot@elevate-fitness.fr": {
+        "status": "sent",
+        "sent_at": 1798275094.4725046,
+        "followup_status": "none"
+    },
+    "saint-augustin@elevate-fitness.fr": {
+        "status": "sent",
+        "sent_at": 1798275331.9203842,
+        "followup_status": "none"
+    },
+    "contact@sport-one.fr": {
+        "status": "sent",
+        "sent_at": 1798275563.7262585,
         "followup_status": "none"
     }
 }
