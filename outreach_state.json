@@ -6871,8 +6871,8 @@
     "info@madamsorgan.com": {
         "status": "sent",
         "sent_at": 1792822076.5296445,
-        "followup_status": "sent",
-        "followup_sent_at": 1798185062.6185071
+        "followup_status": "done",
+        "followup_sent_at": 1798617427.724615
     },
     "info@belgacafe.com": {
         "status": "bounced",
@@ -6882,105 +6882,105 @@
     "nextleveldc15@gmail.com": {
         "status": "sent",
         "sent_at": 1792822572.4147115,
-        "followup_status": "sent",
-        "followup_sent_at": 1798185625.8988135
+        "followup_status": "done",
+        "followup_sent_at": 1798617712.7159297
     },
     "info@bistrocacao.com": {
         "status": "sent",
         "sent_at": 1792822740.1721063,
-        "followup_status": "sent",
-        "followup_sent_at": 1798185795.777567
+        "followup_status": "done",
+        "followup_sent_at": 1798617920.9491193
     },
     "cometpingpong@gmail.com": {
         "status": "sent",
         "sent_at": 1792822925.1592526,
-        "followup_status": "sent",
-        "followup_sent_at": 1798186056.5717108
+        "followup_status": "done",
+        "followup_sent_at": 1798618152.6407425
     },
     "order@dolanuyghur.com": {
         "status": "sent",
         "sent_at": 1792823247.9906092,
-        "followup_status": "sent",
-        "followup_sent_at": 1798186250.6083632
+        "followup_status": "done",
+        "followup_sent_at": 1798618394.031709
     },
     "vip@blackfinndc.com": {
         "status": "sent",
         "sent_at": 1792823505.3010283,
-        "followup_status": "sent",
-        "followup_sent_at": 1798186495.1842945
+        "followup_status": "done",
+        "followup_sent_at": 1798618639.3971536
     },
     "Info@proper21.com": {
         "status": "sent",
         "sent_at": 1792823705.0097947,
-        "followup_status": "sent",
-        "followup_sent_at": 1798186754.1273081
+        "followup_status": "done",
+        "followup_sent_at": 1798618898.793779
     },
     "info@zaytinya.com": {
         "status": "sent",
         "sent_at": 1792823938.9156337,
-        "followup_status": "sent",
-        "followup_sent_at": 1798186976.394895
+        "followup_status": "done",
+        "followup_sent_at": 1798619262.541675
     },
     "info@park14.com": {
         "status": "sent",
         "sent_at": 1792824206.283596,
-        "followup_status": "sent",
-        "followup_sent_at": 1798187248.189955
+        "followup_status": "done",
+        "followup_sent_at": 1798619395.3503816
     },
     "fireplacedc@gmail.com": {
         "status": "sent",
         "sent_at": 1792824362.1992319,
-        "followup_status": "sent",
-        "followup_sent_at": 1798187480.7380073
+        "followup_status": "done",
+        "followup_sent_at": 1798619638.647424
     },
     "bierbarondc@gmail.com": {
         "status": "sent",
         "sent_at": 1792824629.6907532,
-        "followup_status": "sent",
-        "followup_sent_at": 1798187644.3320305
+        "followup_status": "done",
+        "followup_sent_at": 1798619940.366493
     },
     "sampannee2122@gmail.com": {
         "status": "sent",
         "sent_at": 1792824899.1952052,
-        "followup_status": "sent",
-        "followup_sent_at": 1798187877.7759123
+        "followup_status": "done",
+        "followup_sent_at": 1798620265.0708196
     },
     "info@koryouriurara.com": {
         "status": "sent",
         "sent_at": 1792825229.0935764,
-        "followup_status": "sent",
-        "followup_sent_at": 1798188151.3758483
+        "followup_status": "done",
+        "followup_sent_at": 1798620565.8111162
     },
     "info@peacockcafe.com": {
         "status": "sent",
         "sent_at": 1792825497.0274956,
-        "followup_status": "sent",
-        "followup_sent_at": 1798188303.9017167
+        "followup_status": "done",
+        "followup_sent_at": 1798620819.9037857
     },
     "coradosrestaurant@gmail.com": {
         "status": "sent",
         "sent_at": 1792825768.1646557,
-        "followup_status": "sent",
-        "followup_sent_at": 1798188571.3851626
+        "followup_status": "done",
+        "followup_sent_at": 1798621128.6579087
     },
     "info@nelliessportsbar.com": {
         "status": "sent",
         "sent_at": 1792826048.1269546,
-        "followup_status": "sent",
-        "followup_sent_at": 1798188781.258586
+        "followup_status": "done",
+        "followup_sent_at": 1798621371.2921035
     },
     "info@lfty.xyz": "email_not_found",
     "hello@maxwellparkdc.com": {
         "status": "sent",
         "sent_at": 1792907389.0240679,
-        "followup_status": "sent",
-        "followup_sent_at": 1798188970.9246695
+        "followup_status": "done",
+        "followup_sent_at": 1798621568.0034845
     },
     "info@bakedandwired.com": {
         "status": "sent",
         "sent_at": 1792907629.8954685,
-        "followup_status": "sent",
-        "followup_sent_at": 1798189195.8995118
+        "followup_status": "done",
+        "followup_sent_at": 1798621845.149218
     },
     "hello@namakdc.com": {
         "status": "bounced",
@@ -6990,44 +6990,44 @@
     "info@old-europe.com": {
         "status": "sent",
         "sent_at": 1792908119.2880533,
-        "followup_status": "sent",
-        "followup_sent_at": 1798189492.4726937
+        "followup_status": "done",
+        "followup_sent_at": 1798622038.5092845
     },
     "info@amicodc.com": {
         "status": "sent",
         "sent_at": 1792908302.8946931,
-        "followup_status": "sent",
-        "followup_sent_at": 1798269700.580595
+        "followup_status": "done",
+        "followup_sent_at": 1798622292.2251341
     },
     "coffeetalk@thecoffeebardc.com": {
         "status": "sent",
         "sent_at": 1792908605.1165571,
-        "followup_status": "sent",
-        "followup_sent_at": 1798270003.3339937
+        "followup_status": "done",
+        "followup_sent_at": 1798622481.9071884
     },
     "info@tigerforkdc.com": {
         "status": "sent",
         "sent_at": 1792908836.4432428,
-        "followup_status": "sent",
-        "followup_sent_at": 1798270203.7613175
+        "followup_status": "done",
+        "followup_sent_at": 1798622673.34316
     },
     "info@sylvancafe.com": {
         "status": "sent",
         "sent_at": 1792909143.0298963,
-        "followup_status": "sent",
-        "followup_sent_at": 1798270449.9515436
+        "followup_status": "done",
+        "followup_sent_at": 1798622978.510667
     },
     "info@phoxotic.com": {
         "status": "sent",
         "sent_at": 1792909469.916197,
-        "followup_status": "sent",
-        "followup_sent_at": 1798270675.3427434
+        "followup_status": "done",
+        "followup_sent_at": 1798623157.4382887
     },
     "info.pennquarter@citytap.com": {
         "status": "sent",
         "sent_at": 1792909772.697884,
-        "followup_status": "sent",
-        "followup_sent_at": 1798270902.2230005
+        "followup_status": "done",
+        "followup_sent_at": 1798623443.5620837
     },
     "info@redlightbardc.com": {
         "status": "sent",
@@ -14412,6 +14412,140 @@
     "contact@cafeincup.com": {
         "status": "sent",
         "sent_at": 1798537865.0612328,
+        "followup_status": "none"
+    },
+    "info@etabli-strasbourg.com": "email_not_found",
+    "info@gurtlerhoft.fr": "email_not_found",
+    "reception@maison-kammerzell.com": "email_not_found",
+    "contact@lakulture.com": "email_not_found",
+    "reservation@letirebouchon.fr": "email_not_found",
+    "vertici@icloud.com": "email_not_found",
+    "reservation@popetlino.fr": "email_not_found",
+    "boudoir@1741.fr": "email_not_found",
+    "info@cafedutns.fr": "email_not_found",
+    "yummy@sushidaifuku.com": {
+        "status": "sent",
+        "sent_at": 1798617312.2248335,
+        "followup_status": "none"
+    },
+    "info@ristorantelume.fr": {
+        "status": "sent",
+        "sent_at": 1798617575.5691445,
+        "followup_status": "none"
+    },
+    "restaurantmelodie33@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798617808.0423882,
+        "followup_status": "none"
+    },
+    "contact@restaurantlesvoutes.fr": {
+        "status": "sent",
+        "sent_at": 1798617988.080197,
+        "followup_status": "none"
+    },
+    "contact@quatrieme-mur.com": {
+        "status": "sent",
+        "sent_at": 1798618255.6280239,
+        "followup_status": "none"
+    },
+    "evenements.zigzag@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798618502.3931594,
+        "followup_status": "none"
+    },
+    "contact@judorbar.com": {
+        "status": "sent",
+        "sent_at": 1798618746.3913198,
+        "followup_status": "none"
+    },
+    "info@blacklistcafe.com": {
+        "status": "sent",
+        "sent_at": 1798619083.1653626,
+        "followup_status": "none"
+    },
+    "info@boccaccia.fr": {
+        "status": "sent",
+        "sent_at": 1798619327.9044025,
+        "followup_status": "none"
+    },
+    "961beyrouth@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798619482.4872005,
+        "followup_status": "none"
+    },
+    "contact@bodegon.fr": {
+        "status": "sent",
+        "sent_at": 1798619763.920928,
+        "followup_status": "none"
+    },
+    "contact@restaurantvinayakabordeaux.com": {
+        "status": "sent",
+        "sent_at": 1798620082.757303,
+        "followup_status": "none"
+    },
+    "commandesletempsdunepause@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798620438.3219137,
+        "followup_status": "none"
+    },
+    "restaurant@lesnegociants.fr": {
+        "status": "sent",
+        "sent_at": 1798620740.0637257,
+        "followup_status": "none"
+    },
+    "info@elnacional.fr": {
+        "status": "sent",
+        "sent_at": 1798620953.4040782,
+        "followup_status": "none"
+    },
+    "the.connemara@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798621244.856621,
+        "followup_status": "none"
+    },
+    "contact@le1925.fr": {
+        "status": "sent",
+        "sent_at": 1798621497.6914005,
+        "followup_status": "none"
+    },
+    "pizzeria.latradizione33@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798621681.040628,
+        "followup_status": "none"
+    },
+    "cafebastide@orange.fr": {
+        "status": "sent",
+        "sent_at": 1798621935.3739355,
+        "followup_status": "none"
+    },
+    "dim.takis25@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798622125.6722074,
+        "followup_status": "none"
+    },
+    "freresz2015@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798622413.581796,
+        "followup_status": "none"
+    },
+    "cairnrestaurant@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798622584.1326048,
+        "followup_status": "none"
+    },
+    "contact@radis.cafe": {
+        "status": "sent",
+        "sent_at": 1798622794.90627,
+        "followup_status": "none"
+    },
+    "contact@lesrecoltants.fr": {
+        "status": "sent",
+        "sent_at": 1798623063.857037,
+        "followup_status": "none"
+    },
+    "contact@blossom-bordeaux.com": {
+        "status": "sent",
+        "sent_at": 1798623297.7774053,
         "followup_status": "none"
     }
 }
