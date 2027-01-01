@@ -7187,86 +7187,86 @@
     "neilinnnails@gmail.com": {
         "status": "sent",
         "sent_at": 1792996773.815233,
-        "followup_status": "sent",
-        "followup_sent_at": 1798357042.5431156
+        "followup_status": "done",
+        "followup_sent_at": 1798791521.957687
     },
     "info@mareheadspa.com": {
         "status": "sent",
         "sent_at": 1792996999.2071447,
-        "followup_status": "sent",
-        "followup_sent_at": 1798357272.446004
+        "followup_status": "done",
+        "followup_sent_at": 1798791793.182979
     },
     "inkpactotattoostudio@gmail.com": {
         "status": "sent",
         "sent_at": 1792997326.8779602,
-        "followup_status": "sent",
-        "followup_sent_at": 1798357594.4410658
+        "followup_status": "done",
+        "followup_sent_at": 1798791971.4545677
     },
     "info@cadcamcenter.com": {
         "status": "sent",
         "sent_at": 1792997524.2990184,
-        "followup_status": "sent",
-        "followup_sent_at": 1798357896.3923202
+        "followup_status": "done",
+        "followup_sent_at": 1798792219.6878088
     },
     "info@primeinstitute.us": {
         "status": "sent",
         "sent_at": 1792997783.3151968,
-        "followup_status": "sent",
-        "followup_sent_at": 1798358116.6830184
+        "followup_status": "done",
+        "followup_sent_at": 1798792457.6595647
     },
     "office@drcupo.com": {
         "status": "sent",
         "sent_at": 1792998057.2727242,
-        "followup_status": "sent",
-        "followup_sent_at": 1798358333.5394044
+        "followup_status": "done",
+        "followup_sent_at": 1798792620.5116215
     },
     "bluefintunaandsushirsvp@gmail.com": {
         "status": "sent",
         "sent_at": 1792998274.5142026,
-        "followup_status": "sent",
-        "followup_sent_at": 1798358571.67789
+        "followup_status": "done",
+        "followup_sent_at": 1798792881.0150924
     },
     "doedonuts@gmail.com": {
         "status": "sent",
         "sent_at": 1792998534.501267,
-        "followup_status": "sent",
-        "followup_sent_at": 1798358870.4603589
+        "followup_status": "done",
+        "followup_sent_at": 1798793029.8000422
     },
     "pitmaster@mattsbbqpdx.com": {
         "status": "sent",
         "sent_at": 1792998842.943762,
-        "followup_status": "sent",
-        "followup_sent_at": 1798359100.541293
+        "followup_status": "done",
+        "followup_sent_at": 1798793208.8075693
     },
     "fomochicken@gmail.com": {
         "status": "sent",
         "sent_at": 1792999057.7843187,
-        "followup_status": "sent",
-        "followup_sent_at": 1798359303.0647066
+        "followup_status": "done",
+        "followup_sent_at": 1798793528.3384745
     },
     "hello@hereticcoffee.com": {
         "status": "sent",
         "sent_at": 1792999339.5709798,
-        "followup_status": "sent",
-        "followup_sent_at": 1798359446.297383
+        "followup_status": "done",
+        "followup_sent_at": 1798793765.252793
     },
     "info@caferowan.com": {
         "status": "sent",
         "sent_at": 1792999599.5785365,
-        "followup_status": "sent",
-        "followup_sent_at": 1798359719.6967602
+        "followup_status": "done",
+        "followup_sent_at": 1798794043.8825588
     },
     "portland@thestarpizza.com": {
         "status": "sent",
         "sent_at": 1792999901.5395856,
-        "followup_status": "sent",
-        "followup_sent_at": 1798360003.9544091
+        "followup_status": "done",
+        "followup_sent_at": 1798794308.118493
     },
     "info@pizzeriaotto.com": {
         "status": "sent",
         "sent_at": 1793000159.1943555,
-        "followup_status": "sent",
-        "followup_sent_at": 1798360199.2144723
+        "followup_status": "done",
+        "followup_sent_at": 1798794506.8674538
     },
     "yolandashairdesign@icloud.com": "email_not_found",
     "schedule@kyklops.com": "email_not_found",
@@ -7281,62 +7281,68 @@
     "centurycatering84@gmail.com": {
         "status": "sent",
         "sent_at": 1793081232.3202617,
-        "followup_status": "sent",
-        "followup_sent_at": 1798360428.9532096
+        "followup_status": "done",
+        "followup_sent_at": 1798794680.5470614
     },
     "info@hostelcafepdx.com": {
         "status": "sent",
         "sent_at": 1793081492.8067603,
-        "followup_status": "sent",
-        "followup_sent_at": 1798360643.773662
+        "followup_status": "done",
+        "followup_sent_at": 1798794951.5432203
     },
     "hello@bardiane.com": {
         "status": "sent",
         "sent_at": 1793081716.10778,
-        "followup_status": "sent",
-        "followup_sent_at": 1798360836.7817507
+        "followup_status": "done",
+        "followup_sent_at": 1798795262.8936396
     },
     "hello@scotchlodge.com": {
         "status": "sent",
         "sent_at": 1793081945.1598454,
-        "followup_status": "sent",
-        "followup_sent_at": 1798361093.2552586
+        "followup_status": "done",
+        "followup_sent_at": 1798795471.3319561
     },
     "ranchpdx@gmail.com": {
         "status": "sent",
         "sent_at": 1793082166.690712,
-        "followup_status": "sent",
-        "followup_sent_at": 1798361285.2079816
+        "followup_status": "done",
+        "followup_sent_at": 1798795674.6808443
     },
     "info@taleofuspizza.com": {
         "status": "sent",
         "sent_at": 1793082383.4675765,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798795870.9548934
     },
     "whiteelephantpdx@gmail.com": {
         "status": "sent",
         "sent_at": 1793082632.3482199,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798796070.249622
     },
     "jojoinpdx@gmail.com": {
         "status": "sent",
         "sent_at": 1793082824.13796,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798796387.4257827
     },
     "monstermacwings2020@gmail.com": {
         "status": "sent",
         "sent_at": 1793083014.179419,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798796690.707437
     },
     "renhang1128@gmail.com": {
         "status": "sent",
         "sent_at": 1793083206.7655098,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798796896.9029315
     },
     "hello@moberi.com": {
         "status": "sent",
         "sent_at": 1793083425.5681705,
-        "followup_status": "none"
+        "followup_status": "sent",
+        "followup_sent_at": 1798797099.2121913
     },
     "sumosushi2016@outlook.com": {
         "status": "sent",
@@ -14671,13 +14677,142 @@
         "followup_status": "none"
     },
     "contact@knb44.fr": {
-        "status": "sent",
+        "status": "bounced",
         "sent_at": 1798709654.406667,
-        "followup_status": "none"
+        "bounced_at": 1798789797.972465
     },
     "azimroger@live.fr": {
         "status": "sent",
         "sent_at": 1798709898.9143777,
+        "followup_status": "none"
+    },
+    "hello@ninelivescatcafe.com": "email_not_found",
+    "tapyard@greatevents.com": "email_not_found",
+    "reservations@epick.fr": "email_not_found",
+    "info@lacocagne-lyon.fr": "email_not_found",
+    "nantes@vertical-art.fr": {
+        "status": "sent",
+        "sent_at": 1798791340.8949618,
+        "followup_status": "none"
+    },
+    "coucou@chezfranklin.fr": {
+        "status": "sent",
+        "sent_at": 1798791649.5878391,
+        "followup_status": "none"
+    },
+    "santeuilcafe-nantes@live.fr": {
+        "status": "sent",
+        "sent_at": 1798791891.3025727,
+        "followup_status": "none"
+    },
+    "contact@lesdelicesdebeyrouth.fr": {
+        "status": "sent",
+        "sent_at": 1798792079.553564,
+        "followup_status": "none"
+    },
+    "m_educson@yahoo.fr": {
+        "status": "sent",
+        "sent_at": 1798792387.6987553,
+        "followup_status": "none"
+    },
+    "contact@melbournecoffee.fr": {
+        "status": "sent",
+        "sent_at": 1798792519.6775653,
+        "followup_status": "none"
+    },
+    "emmanuelemonot@orange.fr": {
+        "status": "sent",
+        "sent_at": 1798792725.9010868,
+        "followup_status": "none"
+    },
+    "contact@lebalpop.fr": {
+        "status": "sent",
+        "sent_at": 1798792967.7765014,
+        "followup_status": "none"
+    },
+    "delicedasie@outlook.fr": {
+        "status": "sent",
+        "sent_at": 1798793126.9623554,
+        "followup_status": "none"
+    },
+    "latable-rondeportugaise@outlook.com": {
+        "status": "sent",
+        "sent_at": 1798793355.4557352,
+        "followup_status": "none"
+    },
+    "maisonoval@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798793621.4803016,
+        "followup_status": "none"
+    },
+    "contact@le-galopain.fr": {
+        "status": "sent",
+        "sent_at": 1798793907.633233,
+        "followup_status": "none"
+    },
+    "contact@maison-beauhaire.fr": {
+        "status": "sent",
+        "sent_at": 1798794179.824303,
+        "followup_status": "none"
+    },
+    "brussels@yyoga.be": {
+        "status": "sent",
+        "sent_at": 1798794433.7394376,
+        "followup_status": "none"
+    },
+    "salim@i-fitness.be": {
+        "status": "sent",
+        "sent_at": 1798794581.3102744,
+        "followup_status": "none"
+    },
+    "tucker@paul-tucker.com": {
+        "status": "sent",
+        "sent_at": 1798794821.245766,
+        "followup_status": "none"
+    },
+    "info@cyclostudio.be": {
+        "status": "sent",
+        "sent_at": 1798795102.6625862,
+        "followup_status": "none"
+    },
+    "hi@thehouseofyoga.eu": {
+        "status": "sent",
+        "sent_at": 1798795343.6507268,
+        "followup_status": "none"
+    },
+    "bxl@fyzix.be": {
+        "status": "sent",
+        "sent_at": 1798795604.4619102,
+        "followup_status": "none"
+    },
+    "learn@f-lh.be": {
+        "status": "sent",
+        "sent_at": 1798795769.1445904,
+        "followup_status": "none"
+    },
+    "info@changefitness.be": {
+        "status": "sent",
+        "sent_at": 1798796003.6406205,
+        "followup_status": "none"
+    },
+    "saroli.victor@neuf.fr": {
+        "status": "sent",
+        "sent_at": 1798796206.274729,
+        "followup_status": "none"
+    },
+    "lepetitsalonsarl@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798796551.7231615,
+        "followup_status": "none"
+    },
+    "alain.delyon@free.fr": {
+        "status": "sent",
+        "sent_at": 1798796822.514564,
+        "followup_status": "none"
+    },
+    "lounge.cut@gmail.com": {
+        "status": "sent",
+        "sent_at": 1798797015.4118636,
         "followup_status": "none"
     }
 }
